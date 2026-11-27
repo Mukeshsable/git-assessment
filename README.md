@@ -22,3 +22,5 @@ This is my first GitHub project.
 ## New Feature
 
 Added contact page support.
+
+## Learning progress
